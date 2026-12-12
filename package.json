@@ -1,0 +1,11 @@
+{
+  "name": "d3m13n-capsulecraft-dual-node",
+  "version": "5.0.0",
+  "private": true,
+  "description": "D3M13N Capsulecraft dual-node continuity architecture",
+  "type": "module",
+  "scripts": {
+    "start": "node mandala-continuity-bridge/index.js",
+    "check": "node --check mandala-continuity-bridge/index.js"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "architecture": "D3M13N CAPSULECRAFT DUAL-NODE",
+  "version": "5.0.0",
+  "nodes": {
+    "zenith": {
+      "id": "ZENITH-01",
+      "role": "RESERVING_COMPARTMENT",
+      "enabled": true
+    },
+    "solar": {
+      "id": "SOLAR-02",
+      "role": "CONTINUITY_COMPARTMENT",
+      "enabled": true
+    }
+  },
+  "bridge": {
+    "authenticated_sync": true,
+    "append_only_evidence": true,
+    "external_actions_enabled": false,
+    "physical_commands_enabled": false,
+    "ble_mode": "AUTHORIZED_RECEIVE_ONLY",
+    "verification_status": "NOT_INDEPENDENTLY_VERIFIED"
+  }
+}
