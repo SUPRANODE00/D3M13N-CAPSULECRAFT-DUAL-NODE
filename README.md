@@ -19,3 +19,18 @@
 ### Verification
 All node states are software representations until independently
 verified against authorized device telemetry.
+
+---
+
+## Legal and Responsible Use
+
+Read the complete
+[International Law, Privacy & Responsible Use Disclaimer](LEGAL-DISCLAIMER.md)
+before using or contributing to this project.
+
+This project is designed around consent-based telemetry,
+privacy protection, lawful radio operation, and independent
+verification.
+
+No unauthorized device access, RF interference, or physical
+actuation is authorized.
