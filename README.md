@@ -55,3 +55,35 @@ authorized device telemetry.
 D3M13N 𖤐 CAPSULECRAFT v5.0  
 Responsible development. Lawful operation.  
 Consent-based intelligence. Independent verification.
+
+---
+
+## Zenith-Axis · Penta-Sensory Architecture
+
+![D3M13N CAPSULECRAFT Zenith-Axis](assets/zenith-axis-emblem.png)
+
+The central emblem represents the relationship between the physical
+world and its digital counterpart, coordinated through the Zenith-axis.
+
+- Orbital continuity architecture
+- Inverted-pentagram geometric framework
+- Five-sensory symbolic interface
+- Pyramid and stellar alignment
+- Dual-node synchronization concept
+
+
+---
+
+## Zenith-Axis · Penta-Sensory Architecture
+
+![D3M13N CAPSULECRAFT Zenith-Axis](assets/zenith-axis-emblem.png)
+
+The central emblem represents the relationship between the physical
+world and its digital counterpart, coordinated through the Zenith-axis.
+
+- Orbital continuity architecture
+- Inverted-pentagram geometric framework
+- Five-sensory symbolic interface
+- Pyramid and stellar alignment
+- Dual-node synchronization concept
+
