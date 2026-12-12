@@ -1,36 +1,57 @@
 # D3M13N 𖤐 CAPSULECRAFT v5.0
 
-## Dual-Node Mandala Continuity Architecture
+### DUAL-NODE MANDALA CONTINUITY ARCHITECTURE
 
-### Components
-- Zenith-01: reserving compartment.
-- Solar-02: continuity compartment.
-- Mandala Bridge: authenticated state coordination.
-- Evidence: append-only forensic record storage.
+**Origin:** Erik Ivan Rivera  
+**Organization:** D3M13N 𖤐 CAPSULECRAFT  
+**Repository:** SUPRANODE00
 
-### Safety
+## Project Overview
+
+A modular software architecture for consent-based distributed
+intelligence, pseudonymous node identity, telemetry validation,
+compartmentalized memory, and reciprocal computational continuity.
+
+### Architecture
+
+| Component | Designation | Responsibility |
+|---|---|---|
+| Zenith | ZENITH-01 | Reserving compartment |
+| Solar | SOLAR-02 | Continuity compartment |
+| Bridge | MANDALA-BRIDGE | Authenticated state coordination |
+| Evidence | EVIDENCE-VAULT | Evidence provenance and records |
+| Mirror | STATE-MIRROR | Computational state representation |
+
+## Operational Safeguards
+
 - Authorized, receive-only BLE telemetry.
 - Pseudonymous node identities.
-- No RF interference or jamming.
+- Consent-based device pairing.
+- No RF jamming or unauthorized interference.
 - No physical actuation.
-- No automatic deployment.
-- External actions disabled by default.
+- No automatic external deployment.
+- Independent verification of physical measurements.
 
-### Verification
-All node states are software representations until independently
-verified against authorized device telemetry.
+## Governance and Legal Documentation
 
----
+- [International Law Disclaimer](LEGAL-DISCLAIMER.md)
+- [Privacy Policy](PRIVACY.md)
+- [Security Policy](SECURITY.md)
+- [Contributor Guidelines](CONTRIBUTING.md)
+- [MIT License](LICENSE)
 
-## Legal and Responsible Use
+## Public Project Website
 
-Read the complete
-[International Law, Privacy & Responsible Use Disclaimer](LEGAL-DISCLAIMER.md)
-before using or contributing to this project.
+https://supranode00.github.io/D3M13N-CAPSULECRAFT-DUAL-NODE/
 
-This project is designed around consent-based telemetry,
-privacy protection, lawful radio operation, and independent
-verification.
+## Verification Notice
 
-No unauthorized device access, RF interference, or physical
-actuation is authorized.
+All simulated, mirrored, and computational node states remain
+software representations until independently verified against
+authorized device telemetry.
+
+## Attribution
+
+D3M13N 𖤐 CAPSULECRAFT v5.0  
+Responsible development. Lawful operation.  
+Consent-based intelligence. Independent verification.
