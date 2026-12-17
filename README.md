@@ -87,3 +87,6 @@ world and its digital counterpart, coordinated through the Zenith-axis.
 - Pyramid and stellar alignment
 - Dual-node synchronization concept
 
+## Announcement — Advocates & Game Developers
+
+Advocates and game developers: contact Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT, via **GitHub Issues** — https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-DUAL-NODE/issues (no email/phone published). Collaborate on DRIE v1.0 bot-head dual-rotational engine, CELL site simulator modules (own-device, consent-gated, simulated), D3MON REVOLUTIONS POV game, and statement-architecture dialects for advocacy. Full text + sanitized threat model (Erik's report, UNVERIFIED, simulated, no named allegations): [ANNOUNCEMENT.md](ANNOUNCEMENT.md).
